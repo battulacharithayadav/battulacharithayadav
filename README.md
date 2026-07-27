@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,50:4A90D9,100:8FBFE0&height=210&text=Charitha%20Yadav&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ECE%20Student%20%7C%20RF%20%26%20Antenna%20Design%20%7C%20Embedded%20Systems&descAlignY=58&descSize=18" alt="header banner" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B35,50:F7931E,100:1B998B&height=210&text=Charitha%20Yadav&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ECE%20Student%20%7C%20RF%20%26%20Antenna%20Design%20%7C%20Embedded%20Systems&descAlignY=58&descSize=18" alt="header banner" width="100%"/>
 </p>
 
 <h3 align="center">📡 ECE Student @ MGIT Hyderabad &nbsp;·&nbsp; 🔧 VLSI & FPGA &nbsp;·&nbsp; 📶 RF & Antenna Systems &nbsp;·&nbsp; 🤖 Embedded & IoT</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/charithayadav"><img src="https://img.shields.io/badge/LINKEDIN-0B3D91?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:battulacharithayadav@gmail.com"><img src="https://img.shields.io/badge/GMAIL-4A90D9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/GITHUB-8FBFE0?style=for-the-badge&logo=github&logoColor=1a1a1a" /></a>
+  <a href="https://linkedin.com/in/charithayadav"><img src="https://img.shields.io/badge/LINKEDIN-FF6B35?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:battulacharithayadav@gmail.com"><img src="https://img.shields.io/badge/GMAIL-F7931E?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/"><img src="https://img.shields.io/badge/GITHUB-1B998B?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=4A90D9&center=true&vCenter=true&width=650&lines=Designing+circuits+that+don't+fail;RF+%7C+VLSI+%7C+Embedded+%7C+FPGA;Precision+first%2C+trial-and-error+never;Building+toward+avionics-grade+hardware" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=F7931E&center=true&vCenter=true&width=650&lines=Designing+circuits+that+don%27t+fail;RF+%7C+VLSI+%7C+Embedded+%7C+FPGA;Precision+first%2C+trial-and-error+never;Building+toward+avionics-grade+hardware" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CGPA-9.06-4A90D9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/COLLEGE-MGIT%20HYDERABAD-0B3D91?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BRANCH-ECE-8FBFE0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CGPA-9.06-FF6B35?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/COLLEGE-MGIT%20HYDERABAD-F7931E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BRANCH-ECE-1B998B?style=for-the-badge" />
 </p>
 
 ---
@@ -42,7 +42,7 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,arduino,git,github&theme=light" />
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,matlab,git,github&theme=light" />
 </p>
 
 <table>
@@ -51,22 +51,22 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 
 **RF, VLSI & Digital Design**
 <br>
-<img src="https://img.shields.io/badge/VHDL-0B3D91?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/VERILOG_HDL-4A90D9?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/CST_STUDIO_SUITE-8FBFE0?style=flat-square&logoColor=1a1a1a" />
-<img src="https://img.shields.io/badge/XILINX_VIVADO-0B3D91?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/RTL_DESIGN-4A90D9?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/VHDL-FF6B35?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/VERILOG_HDL-F7931E?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/CST_STUDIO_SUITE-1B998B?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/XILINX_VIVADO-FF6B35?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/RTL_DESIGN-F7931E?style=flat-square&logoColor=white" />
 
 </td>
 <td valign="top" width="50%">
 
 **Embedded & Protocols**
 <br>
-<img src="https://img.shields.io/badge/EMBEDDED_C%2FC%2B%2B-0B3D91?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/UART-4A90D9?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/SPI-8FBFE0?style=flat-square&logoColor=1a1a1a" />
-<img src="https://img.shields.io/badge/I2C-0B3D91?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/LORA-4A90D9?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/EMBEDDED_C%2FC%2B%2B-1B998B?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/UART-FF6B35?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/SPI-F7931E?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/I2C-1B998B?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/LORA-FF6B35?style=flat-square&logoColor=white" />
 
 </td>
 </tr>
@@ -77,12 +77,12 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true&theme=cobalt&hide_rank=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=cobalt" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true&theme=sunset&hide_rank=false" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=sunset" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=highcontrast&hide_border=true&ring=FF6B35&fire=F7931E&currStreakLabel=1B998B" />
 </p>
 
 <br>
@@ -168,10 +168,10 @@ Designed and simulated digital circuits — counters, registers, flip-flops — 
 ## 📡 Connect with Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/charithayadav"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B3D91?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:battulacharithayadav@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HI-4A90D9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/charithayadav"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF6B35?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:battulacharithayadav@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HI-1B998B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8FBFE0,50:4A90D9,100:0B3D91&height=100&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B998B,50:F7931E,100:FF6B35&height=100&section=footer" width="100%"/>
 </p>
