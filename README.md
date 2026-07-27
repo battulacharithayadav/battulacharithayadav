@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./chip-banner.png" alt="semiconductor chip" width="60%"/>
+</p>
+
 <h1 align="center">📡 Battula Charitha Yadav</h1>
 
 <h3 align="center">ECE Student @ MGIT Hyderabad &nbsp;·&nbsp; 🔧 VLSI & FPGA &nbsp;·&nbsp; 📶 RF & Antenna Systems &nbsp;·&nbsp; 🤖 Embedded & IoT</h3>
@@ -40,7 +44,7 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,arduino,raspberrypi,matlab,git,github&theme=light" />
+  <img src="https://skillicons.dev/icons?i=java,arduino,raspberrypi,matlab,git,github&theme=light&perline=6" />
 </p>
 
 <table>
@@ -68,6 +72,17 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 
 </td>
 </tr>
+<tr>
+<td colspan="2">
+
+**Languages**
+<br>
+<img src="https://img.shields.io/badge/JAVA-FF6B35?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/C%2FC%2B%2B-F7931E?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/MATLAB-1B998B?style=flat-square&logoColor=white" />
+
+</td>
+</tr>
 </table>
 
 <br>
@@ -78,7 +93,7 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 |---|---|
 | 🎓 **CGPA** | 9.06 / 10 |
 | 📍 **Location** | Hyderabad, India |
-| ⚙️ **Core Stack** | VHDL · Verilog HDL · Embedded C/C++ · CST Studio Suite |
+| ⚙️ **Core Stack** | VHDL · Verilog HDL · Embedded C/C++ · Java · CST Studio Suite |
 | 🔬 **Internship** | VLSI Design Intern, DLRL (Defence Electronics Research Lab) |
 | 📶 **Focus Areas** | RF & Antenna Design, VLSI/RTL Design, Embedded Systems, IoT |
 
