@@ -40,7 +40,7 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,matlab,git,github&theme=light" />
+  <img src="https://skillicons.dev/icons?i=java,arduino,raspberrypi,matlab,git,github&theme=light" />
 </p>
 
 <table>
@@ -81,6 +81,14 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 | ⚙️ **Core Stack** | VHDL · Verilog HDL · Embedded C/C++ · CST Studio Suite |
 | 🔬 **Internship** | VLSI Design Intern, DLRL (Defence Electronics Research Lab) |
 | 📶 **Focus Areas** | RF & Antenna Design, VLSI/RTL Design, Embedded Systems, IoT |
+
+<br>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/battulacharithayadav/battulacharithayadav/output/github-contribution-grid-snake.svg" alt="snake animation" width="80%"/>
+</p>
 
 <br>
 
