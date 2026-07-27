@@ -1,17 +1,15 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B35,50:F7931E,100:1B998B&height=210&text=Charitha%20Yadav&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ECE%20Student%20%7C%20RF%20%26%20Antenna%20Design%20%7C%20Embedded%20Systems&descAlignY=58&descSize=18" alt="header banner" width="100%"/>
-</p>
+<h1 align="center">📡 Battula Charitha Yadav</h1>
 
-<h3 align="center">📡 ECE Student @ MGIT Hyderabad &nbsp;·&nbsp; 🔧 VLSI & FPGA &nbsp;·&nbsp; 📶 RF & Antenna Systems &nbsp;·&nbsp; 🤖 Embedded & IoT</h3>
+<h3 align="center">ECE Student @ MGIT Hyderabad &nbsp;·&nbsp; 🔧 VLSI & FPGA &nbsp;·&nbsp; 📶 RF & Antenna Systems &nbsp;·&nbsp; 🤖 Embedded & IoT</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/charithayadav"><img src="https://img.shields.io/badge/LINKEDIN-FF6B35?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:battulacharithayadav@gmail.com"><img src="https://img.shields.io/badge/GMAIL-F7931E?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/GITHUB-1B998B?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/battulacharithayadav"><img src="https://img.shields.io/badge/GITHUB-1B998B?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=F7931E&center=true&vCenter=true&width=650&lines=Designing+circuits+that+don%27t+fail;RF+%7C+VLSI+%7C+Embedded+%7C+FPGA;Precision+first%2C+trial-and-error+never;Building+toward+avionics-grade+hardware" alt="Typing SVG" />
+  <i>Designing circuits that don't fail — RF · VLSI · Embedded · FPGA</i>
 </p>
 
 <p align="center">
@@ -74,16 +72,15 @@ goal: "Hardware/RF Engineering role in aerospace & embedded systems"
 
 <br>
 
-## 📊 GitHub Stats
+## 📊 Quick Facts
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true&theme=sunset&hide_rank=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=sunset" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=highcontrast&hide_border=true&ring=FF6B35&fire=F7931E&currStreakLabel=1B998B" />
-</p>
+| | |
+|---|---|
+| 🎓 **CGPA** | 9.06 / 10 |
+| 📍 **Location** | Hyderabad, India |
+| ⚙️ **Core Stack** | VHDL · Verilog HDL · Embedded C/C++ · CST Studio Suite |
+| 🔬 **Internship** | VLSI Design Intern, DLRL (Defence Electronics Research Lab) |
+| 📶 **Focus Areas** | RF & Antenna Design, VLSI/RTL Design, Embedded Systems, IoT |
 
 <br>
 
@@ -172,6 +169,5 @@ Designed and simulated digital circuits — counters, registers, flip-flops — 
   <a href="mailto:battulacharithayadav@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HI-1B998B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B998B,50:F7931E,100:FF6B35&height=100&section=footer" width="100%"/>
-</p>
+---
+<p align="center">⭐ Thanks for stopping by!</p>
